@@ -1,0 +1,110 @@
+{
+  "nameHeader": "Diroil James",
+  "name": "Keumouo Tadaha Diroil James",
+  "title": "Data Engineer",
+  "tagline": "Computer Engineer — Data Engineering, Cloud & AI",
+  "availability": "Looking for a 6-month internship from 2027",
+  "location": "Paris, Île-de-France",
+  "email": "jameskeumouo@gmail.com",
+  "phone": "+33 6 10 82 66 23",
+  "linkedin": "https://www.linkedin.com/in/james-keumouo-332b992b5/",
+  "github": "https://github.com/DIROIL",
+  "home": "Home",
+  "cv": "CV",
+  "viewProjects": "View projects",
+  "contactMe": "Contact me",
+  "about": "About",
+  "description": "Computer engineer and Data Engineer, I build reliable data ingestion and transformation pipelines, from the business need to usable data. I am comfortable with lakehouse architectures (bronze / silver / gold), orchestration with Apache Airflow, distributed processing with Spark and data quality. Currently studying an MSc in Data Engineering & Cloud Computing at aivancity (Paris), I am also interested in generative AI and agentic systems.",
+  "skills": "Skills",
+  "skillGroups": [
+    { "category": "Data Engineering", "items": ["ETL / ELT pipelines", "Lakehouse (medallion)", "Apache Spark / PySpark", "Apache Airflow", "Kafka", "Hive / HDFS"] },
+    { "category": "Languages", "items": ["Python", "SQL", "Java", "C#", "Bash"] },
+    { "category": "Cloud & DevOps", "items": ["Docker", "Kubernetes", "CI/CD", "Git / GitHub", "Azure", "Databricks"] },
+    { "category": "Data Quality", "items": ["pytest", "Allure", "Bruno", "Anomaly detection", "Load testing (Locust)"] },
+    { "category": "Databases", "items": ["PostgreSQL", "MySQL", "MongoDB", "Cassandra"] },
+    { "category": "BI & Monitoring", "items": ["Power BI", "Grafana", "Prometheus"] },
+    { "category": "AI & Machine Learning", "items": ["Random Forest", "LSTM", "LLM / RAG", "n8n", "Scikit-learn"] }
+  ],
+  "experience": "Work experience",
+  "experiences": [
+    {
+      "role": "Data Engineer / Data Tester — Quality Assurance (DSI)",
+      "company": "Orange Cameroon",
+      "period": "Nov. 2025 – Nov. 2026",
+      "place": "Douala",
+      "points": [
+        "Built a data ingestion chain into a lakehouse following the medallion architecture (bronze, silver, gold), driven by DAGs.",
+        "Deployed and administered the Apache Airflow environment (Kubernetes / OpenShift cluster) to orchestrate Spark jobs.",
+        "Designed and ran data quality tests (pytest, Allure, Bruno) and load tests (Locust).",
+        "Monitoring and anomaly detection (Grafana, Prometheus), reporting and documenting results to business teams."
+      ]
+    },
+    {
+      "role": "Data / ML Engineering Intern — Transmission Engineering (DIDR)",
+      "company": "Orange Cameroon",
+      "period": "Mar. 2025 – Sep. 2025",
+      "place": "Douala",
+      "points": [
+        "Designed a web decision-support platform for capacity analysis of the transmission network (microservices architecture).",
+        "Developed an LSTM traffic forecasting model and a recommendation engine (Random Forest).",
+        "Automated technical document generation (OCR + rules); wrote the final-year thesis."
+      ]
+    },
+    {
+      "role": "Back-End Developer Intern",
+      "company": "CCA Bank",
+      "period": "Jul. 2024 – Aug. 2024",
+      "place": "Douala",
+      "points": [
+        "Developed a business application in Java (OOP, SQL) with design patterns, using agile methodology."
+      ]
+    },
+    {
+      "role": "Front-End Developer Intern",
+      "company": "NetSAP",
+      "period": "Jul. 2023 – Aug. 2023",
+      "place": "Yaoundé",
+      "points": [
+        "Built dynamic web interfaces (React, Next.js, Tailwind CSS) with REST API integration."
+      ]
+    }
+  ],
+  "projects": "Projects",
+  "projectList": [
+    {
+      "title": "CampusData — Data ingestion & quality",
+      "description": "REST API (FastAPI, PostgreSQL) for CSV ingestion with Pydantic validation, idempotent worker, real-time Kafka stream, Docker / Kubernetes containerization and CI/CD.",
+      "tags": ["FastAPI", "PostgreSQL", "Kafka", "Docker", "Kubernetes", "CI/CD"],
+      "link": "https://github.com/DIROIL/CampusData"
+    },
+    {
+      "title": "AI Agent — Email automation (GenAI)",
+      "description": "Automated workflow (n8n) powered by generative AI (LLM) to understand free text, with a RAG pipeline being integrated.",
+      "tags": ["n8n", "LLM", "RAG", "Python"],
+      "link": "https://github.com/DIROIL/genai-n8n-student-emails"
+    },
+    {
+      "title": "TntOcm — Network capacity analysis (thesis)",
+      "description": "Decision-support platform for the transmission network: LSTM traffic forecasting, Random Forest recommendation and automated technical document generation.",
+      "tags": ["LSTM", "Random Forest", "Microservices", "OCR"],
+      "link": "https://github.com/DIROIL"
+    }
+  ],
+  "education": "Education",
+  "educationList": [
+    { "degree": "MSc Data Engineering & Cloud Computing (DE2)", "school": "aivancity School of AI & Data — Paris", "period": "2026 – 2027", "detail": "Big Data, Lakehouse, Azure Cloud, Data Quality" },
+    { "degree": "Engineering Degree in Computer Science", "school": "ENSPY — University of Yaoundé I", "period": "2025", "detail": "With honours (Mention Bien)" }
+  ],
+  "certifications": "Certifications",
+  "certList": [
+    "Databricks Fundamentals Accreditation (2026)",
+    "Google Data Analytics Professional (2025)",
+    "Power BI Certification (in progress)"
+  ],
+  "languages": "Languages",
+  "languageList": ["French: native", "English: advanced (C1)"],
+  "contact": "Contact",
+  "summary": "Professional summary",
+  "printCV": "Print CV",
+  "viewCode": "View code"
+}

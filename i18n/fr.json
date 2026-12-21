@@ -1,0 +1,110 @@
+{
+  "nameHeader": "Diroil James",
+  "name": "Keumouo Tadaha Diroil James",
+  "title": "Data Engineer",
+  "tagline": "Ingénieur en informatique — Ingénierie de la donnée, Cloud & IA",
+  "availability": "En recherche d'un stage de 6 mois à partir de 2027",
+  "location": "Paris, Île-de-France",
+  "email": "jameskeumouo@gmail.com",
+  "phone": "+33 6 10 82 66 23",
+  "linkedin": "https://www.linkedin.com/in/james-keumouo-332b992b5/",
+  "github": "https://github.com/DIROIL",
+  "home": "Accueil",
+  "cv": "CV",
+  "viewProjects": "Voir les projets",
+  "contactMe": "Me contacter",
+  "about": "À propos",
+  "description": "Ingénieur en informatique et Data Engineer, je conçois des pipelines d'ingestion et de transformation de données fiables, du besoin métier jusqu'à la donnée exploitable. Je suis à l'aise avec les architectures lakehouse (bronze / silver / gold), l'orchestration avec Apache Airflow, le traitement distribué avec Spark et la mise en qualité des données. Actuellement en MSc Data Engineering & Cloud Computing à aivancity (Paris), je m'intéresse également à l'IA générative et aux systèmes agentiques.",
+  "skills": "Compétences",
+  "skillGroups": [
+    { "category": "Data Engineering", "items": ["Pipelines ETL / ELT", "Lakehouse (médaillon)", "Apache Spark / PySpark", "Apache Airflow", "Kafka", "Hive / HDFS"] },
+    { "category": "Langages", "items": ["Python", "SQL", "Java", "C#", "Bash"] },
+    { "category": "Cloud & DevOps", "items": ["Docker", "Kubernetes", "CI/CD", "Git / GitHub", "Azure", "Databricks"] },
+    { "category": "Qualité des données", "items": ["pytest", "Allure", "Bruno", "Détection d'anomalies", "Tests de charge (Locust)"] },
+    { "category": "Bases de données", "items": ["PostgreSQL", "MySQL", "MongoDB", "Cassandra"] },
+    { "category": "BI & Supervision", "items": ["Power BI", "Grafana", "Prometheus"] },
+    { "category": "IA & Machine Learning", "items": ["Random Forest", "LSTM", "LLM / RAG", "n8n", "Scikit-learn"] }
+  ],
+  "experience": "Expérience professionnelle",
+  "experiences": [
+    {
+      "role": "Data Engineer / Data Tester — Assurance Qualité (DSI)",
+      "company": "Orange Cameroun",
+      "period": "Nov. 2025 – Nov. 2026",
+      "place": "Douala",
+      "points": [
+        "Mise en place d'une chaîne d'ingestion de données dans un lakehouse selon l'architecture médaillon (bronze, silver, gold), pilotée par des DAG.",
+        "Déploiement et administration de l'environnement Apache Airflow (cluster Kubernetes / OpenShift) pour orchestrer les jobs Spark.",
+        "Conception et exécution de tests de qualité des données (pytest, Allure, Bruno) et de tests de montée en charge (Locust).",
+        "Monitoring et détection d'anomalies (Grafana, Prometheus), restitution et documentation des résultats auprès des équipes métier."
+      ]
+    },
+    {
+      "role": "Stagiaire Ingénieur Data / ML — Ingénierie des Transmissions (DIDR)",
+      "company": "Orange Cameroun",
+      "period": "Mars 2025 – Sept. 2025",
+      "place": "Douala",
+      "points": [
+        "Conception d'une plateforme web d'aide à la décision pour l'analyse capacitaire du réseau de transmission (architecture microservices).",
+        "Développement d'un modèle LSTM de prévision du trafic et d'un moteur de recommandation (Random Forest).",
+        "Automatisation de la génération de documents techniques (OCR + règles) ; rédaction du mémoire de fin d'études."
+      ]
+    },
+    {
+      "role": "Stagiaire Développeur Back-End",
+      "company": "CCA Bank",
+      "period": "Juil. 2024 – Août 2024",
+      "place": "Douala",
+      "points": [
+        "Développement d'une application métier en Java (POO, SQL) avec des design patterns, en méthode agile."
+      ]
+    },
+    {
+      "role": "Stagiaire Développeur Front-End",
+      "company": "NetSAP",
+      "period": "Juil. 2023 – Août 2023",
+      "place": "Yaoundé",
+      "points": [
+        "Développement d'interfaces web dynamiques (React, Next.js, Tailwind CSS) avec intégration d'APIs REST."
+      ]
+    }
+  ],
+  "projects": "Projets",
+  "projectList": [
+    {
+      "title": "CampusData — Ingestion & qualité des données",
+      "description": "API REST (FastAPI, PostgreSQL) d'ingestion de fichiers CSV avec validation Pydantic, worker idempotent, flux temps réel Kafka, conteneurisation Docker / Kubernetes et CI/CD.",
+      "tags": ["FastAPI", "PostgreSQL", "Kafka", "Docker", "Kubernetes", "CI/CD"],
+      "link": "https://github.com/DIROIL/CampusData"
+    },
+    {
+      "title": "Agent IA — Automatisation d'e-mails (GenAI)",
+      "description": "Workflow automatisé (n8n) s'appuyant sur l'IA générative (LLM) pour comprendre du texte libre, avec intégration d'un pipeline RAG.",
+      "tags": ["n8n", "LLM", "RAG", "Python"],
+      "link": "https://github.com/DIROIL/genai-n8n-student-emails"
+    },
+    {
+      "title": "TntOcm — Analyse capacitaire réseau (mémoire)",
+      "description": "Plateforme d'aide à la décision pour le réseau de transmission : prévision LSTM du trafic, recommandation Random Forest et génération automatique de documents techniques.",
+      "tags": ["LSTM", "Random Forest", "Microservices", "OCR"],
+      "link": "https://github.com/DIROIL"
+    }
+  ],
+  "education": "Formation",
+  "educationList": [
+    { "degree": "MSc Data Engineering & Cloud Computing (DE2)", "school": "aivancity School of AI & Data — Paris", "period": "2026 – 2027", "detail": "Big Data, Lakehouse, Cloud Azure, Data Quality" },
+    { "degree": "Diplôme d'Ingénieur en Génie Informatique", "school": "ENSPY — Université de Yaoundé I", "period": "2025", "detail": "Mention Bien" }
+  ],
+  "certifications": "Certifications",
+  "certList": [
+    "Databricks Fundamentals Accreditation (2026)",
+    "Google Data Analytics Professional (2025)",
+    "Certification Power BI (en cours)"
+  ],
+  "languages": "Langues",
+  "languageList": ["Français : langue maternelle", "Anglais : avancé (C1)"],
+  "contact": "Contact",
+  "summary": "Résumé professionnel",
+  "printCV": "Imprimer le CV",
+  "viewCode": "Voir le code"
+}
